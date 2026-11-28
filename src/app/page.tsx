@@ -61,6 +61,15 @@ const services = [
 const projects = [
   {
     number: "01",
+    letter: "P",
+    category: "Point of Sale & Business Management",
+    name: "SamgroTech POS",
+    description:
+      "A production-ready point-of-sale and business management system for product sales, stock tracking, checkout and sales history.",
+    status: "LIVE · PRODUCTION",
+  },
+  {
+    number: "02",
     letter: "D",
     category: "Business Finance & Accounting",
     name: "Dallas",
@@ -69,7 +78,7 @@ const projects = [
     status: "IN DEVELOPMENT",
   },
   {
-    number: "02",
+    number: "03",
     letter: "S",
     category: "Cybersecurity Intelligence",
     name: "Sentinel",
@@ -78,7 +87,7 @@ const projects = [
     status: "IN DEVELOPMENT",
   },
   {
-    number: "03",
+    number: "04",
     letter: "W",
     category: "Web Design & Development",
     name: "Business Web Solutions",
@@ -525,7 +534,7 @@ export default function Home() {
           </h2>
 
           <p className="mt-5 max-w-xl leading-7 text-slate-400">
-            A look at the digital products and concepts we are developing.
+            A selection of digital products and initiatives built by SamgroTech Solutions.
           </p>
 
           <div className="mt-14 grid gap-6 lg:grid-cols-3">
@@ -571,7 +580,7 @@ export default function Home() {
           </div>
 
           <p className="mt-7 text-xs text-slate-500">
-            These are internal projects and concepts, not client deployments.
+            Project statuses distinguish products already in production from initiatives still in development.
           </p>
 
         </div>
