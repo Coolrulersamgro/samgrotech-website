@@ -299,9 +299,6 @@ export default function SamuelGrowtherPage() {
               <p className="text-sm leading-8 text-slate-300 sm:text-base">
                 Born and raised in Kakamega Town, Kenya, Samuel developed an ambition from childhood to become a businessman. His love for computers and dream of becoming a programmer inspired his interest in Information Technology and technology entrepreneurship. Self-motivation has been a major source of inspiration in his journey, alongside determination and continuous learning.
               </p>
-              <p className="mt-4 text-sm leading-8 text-slate-400 sm:text-base">
-                Self-motivation has been a major source of inspiration in his journey. He values determination, continuous learning and the courage to keep pursuing his goals when progress takes time.
-              </p>
             </div>
           </section>
           <section>
