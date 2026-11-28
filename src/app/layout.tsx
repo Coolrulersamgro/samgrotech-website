@@ -17,6 +17,9 @@ const siteUrl = "https://samgrotech-website.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
+  alternates: {
+    canonical: "/",
+  },
   title: {
     default: "Samuel Growther | Founder of SamgroTech Solutions",
     template: "%s | samgroTech Solutions",
