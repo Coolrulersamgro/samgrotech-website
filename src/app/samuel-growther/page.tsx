@@ -18,12 +18,24 @@ export const metadata: Metadata = {
       "The life story, background, education, professional journey and technology ambitions of Samuel Growther.",
     siteName: "SamgroTech Solutions",
     locale: "en_KE",
+    images: [
+      {
+        url: `${siteUrl}/samuel-growther.jpg`,
+        alt: "Samuel Growther, Founder of SamgroTech Solutions",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Biography of Samuel Growther | SamgroTech Founder",
     description:
       "Biography of Samuel Growther, Kenyan technology enthusiast, programmer and Founder of SamgroTech Solutions.",
+    images: [
+      {
+        url: `${siteUrl}/samuel-growther.jpg`,
+        alt: "Samuel Growther, Founder of SamgroTech Solutions",
+      },
+    ],
   },
 };
 
