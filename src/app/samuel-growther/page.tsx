@@ -112,7 +112,7 @@ const projects = [
     name: "SamgroTech POS",
     type: "Business management & point of sale",
     description:
-      "A cloud-based point-of-sale and business management system with product and stock tracking, cash and M-Pesa checkout, digital receipts, sales history, and customer-named credit accounts with partial repayment tracking.",
+      "A production-ready point-of-sale and business management system with product and stock tracking, cash and M-Pesa checkout, digital receipts and sales history.",
     status: "Live · Production",
     live: true,
     url: "https://samgrotech-pos.vercel.app",
