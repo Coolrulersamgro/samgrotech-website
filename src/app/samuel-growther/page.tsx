@@ -5,9 +5,9 @@ const siteUrl = "https://samgrotech-website.vercel.app";
 const profileUrl = `${siteUrl}/samuel-growther`;
 
 export const metadata: Metadata = {
-  title: "Samuel Growther | IT Professional & SamgroTech Founder",
+  title: "Samuel Growther | Official Biography, IT Professional & Founder",
   description:
-    "Official biography of Samuel Growther, Kenyan IT professional and founder of SamgroTech Solutions. Explore his IT education at MMUST, KRA industrial attachment, technology projects and professional interests.",
+    "Read the official biography of Samuel Growther, Kenyan IT professional, technology builder and founder of SamgroTech Solutions. Learn about his IT education at MMUST, KRA industrial attachment and technology projects.",
   alternates: { canonical: profileUrl },
   keywords: ["Samuel Growther", "SamgroTech Solutions", "Samuel Growther biography", "SamgroTech founder", "Kenyan IT entrepreneur", "Information Technology Kenya"],
   openGraph: {
@@ -41,64 +41,102 @@ export const metadata: Metadata = {
 
 const person = {
   "@context": "https://schema.org",
-  "@type": "ProfilePage",
-  "@id": `${profileUrl}#webpage`,
-  url: profileUrl,
-  name: "Samuel Growther | IT Professional & Founder of SamgroTech Solutions",
-  description:
-    "Official biography of Samuel Growther, a Kenyan IT professional and founder of SamgroTech Solutions, covering his education, practical experience and technology projects.",
-  inLanguage: "en-KE",
-  dateCreated: "2026-11-24",
-  dateModified: "2026-12-05",
-  isPartOf: {
-    "@type": "WebSite",
-    "@id": `${siteUrl}/#website`,
-    url: siteUrl,
-    name: "SamgroTech Solutions",
-  },
-  mainEntity: {
-    "@type": "Person",
-    "@id": `${profileUrl}#person`,
-    name: "Samuel Growther",
-    url: profileUrl,
-    mainEntityOfPage: { "@id": `${profileUrl}#webpage` },
-    image: {
-      "@type": "ImageObject",
-      url: `${siteUrl}/samuel-growther.jpg`,
-      caption: "Samuel Growther, Founder of SamgroTech Solutions",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": `${siteUrl}/#website`,
+      url: siteUrl,
+      name: "SamgroTech Solutions",
+      inLanguage: "en-KE",
+      publisher: { "@id": `${siteUrl}/#organization` },
     },
-    description:
-      "Samuel Growther is a Kenyan IT professional, technology builder and founder of SamgroTech Solutions. He completed a Diploma in Information Technology at Masinde Muliro University of Science and Technology (MMUST), is pursuing a Bachelor's Degree in IT, and gained practical IT support and networking experience during an industrial attachment at the Kenya Revenue Authority (KRA).",
-    jobTitle: "Founder of SamgroTech Solutions and IT Professional",
-    worksFor: {
+    {
       "@type": "Organization",
       "@id": `${siteUrl}/#organization`,
       name: "SamgroTech Solutions",
+      alternateName: ["SamgroTech", "samgroTech"],
       url: siteUrl,
+      logo: {
+        "@type": "ImageObject",
+        url: `${siteUrl}/images/samgrotech-logo.png`,
+      },
+      description: "A Kenya-based technology business focused on web development, software development, IT support, networking, cybersecurity and practical business technology solutions.",
+      founder: { "@id": `${profileUrl}#person` },
+      areaServed: { "@type": "Country", name: "Kenya" },
     },
-    homeLocation: {
-      "@type": "Place",
-      name: "Kakamega, Kenya",
+    {
+      "@type": "ProfilePage",
+      "@id": `${profileUrl}#webpage`,
+      url: profileUrl,
+      name: "Samuel Growther | Official Biography",
+      description: "Official biography of Samuel Growther, Kenyan IT professional, technology builder and founder of SamgroTech Solutions.",
+      inLanguage: "en-KE",
+      dateCreated: "2026-11-24",
+      dateModified: "2026-12-05",
+      isPartOf: { "@id": `${siteUrl}/#website` },
+      mainEntity: { "@id": `${profileUrl}#person` },
+      breadcrumb: { "@id": `${profileUrl}#breadcrumb` },
     },
-    alumniOf: {
-      "@type": "CollegeOrUniversity",
-      name: "Masinde Muliro University of Science and Technology",
-      alternateName: "MMUST",
+    {
+      "@type": "Person",
+      "@id": `${profileUrl}#person`,
+      name: "Samuel Growther",
+      url: profileUrl,
+      image: {
+        "@type": "ImageObject",
+        url: `${siteUrl}/samuel-growther.jpg`,
+        caption: "Samuel Growther, Founder of SamgroTech Solutions",
+      },
+      description: "Samuel Growther is a Kenyan IT professional, technology builder and founder of SamgroTech Solutions. He completed a Diploma in Information Technology at Masinde Muliro University of Science and Technology (MMUST), is pursuing a Bachelor's Degree in Information Technology, and gained practical IT support and networking experience during an industrial attachment at the Kenya Revenue Authority (KRA).",
+      jobTitle: "Founder of SamgroTech Solutions and IT Professional",
+      worksFor: { "@id": `${siteUrl}/#organization` },
+      homeLocation: {
+        "@type": "Place",
+        name: "Kakamega, Kenya",
+        address: {
+          "@type": "PostalAddress",
+          addressLocality: "Kakamega",
+          addressCountry: "KE",
+        },
+      },
+      alumniOf: {
+        "@type": "CollegeOrUniversity",
+        name: "Masinde Muliro University of Science and Technology",
+        alternateName: "MMUST",
+      },
+      knowsAbout: [
+        "Information Technology",
+        "Web Development",
+        "Software Development",
+        "IT Support",
+        "Computer Networking",
+        "Cybersecurity",
+        "Business Technology Solutions",
+      ],
+      sameAs: [
+        "https://www.linkedin.com/in/samuel-growther",
+        "https://github.com/Coolrulersamgro",
+      ],
     },
-    knowsAbout: [
-      "Information Technology",
-      "Web Development",
-      "Software Development",
-      "IT Support",
-      "Computer Networking",
-      "Cybersecurity",
-      "Business Technology Solutions",
-    ],
-    sameAs: [
-      "https://www.linkedin.com/in/samuel-growther",
-      "https://github.com/Coolrulersamgro",
-    ],
-  },
+    {
+      "@type": "BreadcrumbList",
+      "@id": `${profileUrl}#breadcrumb`,
+      itemListElement: [
+        {
+          "@type": "ListItem",
+          position: 1,
+          name: "SamgroTech Solutions",
+          item: siteUrl,
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "Samuel Growther",
+          item: profileUrl,
+        },
+      ],
+    },
+  ],
 };
 
 const skills = [
