@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     locale: "en_KE",
     images: [
       {
-        url: `${siteUrl}/samuel-growther.jpg`,
+        url: `${siteUrl}/Paris%20Selfie%20with%20Eiffel%20Tower.png`,
         alt: "Samuel Growther, Founder of SamgroTech Solutions",
       },
     ],
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
       "Official profile of Samuel Growther, Kenyan IT professional, technology builder and founder of SamgroTech Solutions.",
     images: [
       {
-        url: `${siteUrl}/samuel-growther.jpg`,
+        url: `${siteUrl}/Paris%20Selfie%20with%20Eiffel%20Tower.png`,
         alt: "Samuel Growther, Founder of SamgroTech Solutions",
       },
     ],
@@ -84,7 +84,7 @@ const person = {
       url: profileUrl,
       image: {
         "@type": "ImageObject",
-        url: `${siteUrl}/samuel-growther.jpg`,
+        url: `${siteUrl}/Paris%20Selfie%20with%20Eiffel%20Tower.png`,
         caption: "Samuel Growther, Founder of SamgroTech Solutions",
       },
       description: "Samuel Growther is a Kenyan IT professional, technology builder and founder of SamgroTech Solutions. He completed a Diploma in Information Technology at Masinde Muliro University of Science and Technology (MMUST), is pursuing a Bachelor's Degree in Information Technology, and gained practical IT support and networking experience during an industrial attachment at the Kenya Revenue Authority (KRA).",
@@ -296,7 +296,7 @@ export default function SamuelGrowtherPage() {
               <div className="absolute -inset-4 rounded-[2.5rem] bg-gradient-to-br from-cyan-400/20 to-blue-600/20 blur-2xl" />
               <div className="relative aspect-square rounded-[2rem] border border-cyan-200/20 bg-gradient-to-br from-[#142a46] via-[#101a30] to-[#0b1020] p-3 shadow-2xl shadow-black/40">
                 <div className="relative h-full w-full overflow-hidden rounded-[1.5rem] border border-white/10">
-                  <img src="/samuel-growther.jpg" alt="Samuel Growther" className="h-full w-full object-cover object-center" />
+                  <img src="/Paris%20Selfie%20with%20Eiffel%20Tower.png" alt="Samuel Growther at the Eiffel Tower in Paris" className="h-full w-full object-cover object-center" />
                 </div>
               </div>
               <div className="absolute -bottom-4 -right-3 rounded-2xl border border-white/10 bg-[#111b2d] px-4 py-3 shadow-xl">
@@ -318,6 +318,24 @@ export default function SamuelGrowtherPage() {
                 <p className="mt-2 text-sm font-bold text-white">{value}</p>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="photo-gallery" className="relative z-10 border-b border-white/[0.08] bg-[#090f1d]">
+        <div className="mx-auto max-w-6xl px-5 py-12 sm:px-8">
+          <p className="text-[11px] font-bold uppercase tracking-[0.28em] text-cyan-300">Photo gallery</p>
+          <h2 id="photo-gallery" className="mt-3 text-2xl font-bold tracking-tight text-white">Samuel Growther</h2>
+          <p className="mt-2 max-w-2xl text-sm leading-7 text-slate-400">A few personal moments from Samuel&apos;s journey.</p>
+          <div className="mt-7 grid gap-5 sm:grid-cols-2">
+            <figure className="overflow-hidden rounded-3xl border border-white/10 bg-white/[0.025]">
+              <img src="/Paris%20Selfie%20with%20Eiffel%20Tower.png" alt="Samuel Growther in Paris with the Eiffel Tower in the background" className="aspect-[4/3] w-full object-cover object-center" />
+              <figcaption className="p-4 text-sm font-semibold text-slate-200">Paris, France</figcaption>
+            </figure>
+            <figure className="overflow-hidden rounded-3xl border border-white/10 bg-white/[0.025]">
+              <img src="/Confident%20Walk%20Through%20the%20Greenery.png" alt="Samuel Growther walking outdoors along a green path" className="aspect-[4/3] w-full object-cover object-center" />
+              <figcaption className="p-4 text-sm font-semibold text-slate-200">A moment outdoors</figcaption>
+            </figure>
           </div>
         </div>
       </section>
