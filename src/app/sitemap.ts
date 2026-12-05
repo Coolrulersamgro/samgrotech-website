@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 
 const siteUrl = "https://samgrotech-website.vercel.app";
-const lastContentUpdate = new Date("2026-11-28T17:53:18.000Z");
+const lastContentUpdate = new Date("2026-12-05T09:45:00.000Z");
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
