@@ -21,11 +21,11 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   title: {
-    default: "Samuel Growther | Founder of SamgroTech Solutions",
-    template: "%s | samgroTech Solutions",
+    default: "SamgroTech Solutions | Founded by Samuel Growther",
+    template: "%s | SamgroTech Solutions",
   },
   description:
-    "Official website of SamgroTech Solutions, founded by Samuel Growther in Kenya. Explore his biography and discover web development, software, IT support, networking and business technology solutions.",
+    "Official website of SamgroTech Solutions, founded by Samuel Growther, a Kenyan IT professional. Explore technology services, software projects and the founder’s professional biography.",
   applicationName: "samgroTech Solutions",
   keywords: [
     "samgroTech Solutions",
@@ -49,9 +49,9 @@ export const metadata: Metadata = {
     locale: "en_KE",
     url: "/",
     siteName: "samgroTech Solutions",
-    title: "Samuel Growther | Founder of SamgroTech Solutions",
+    title: "SamgroTech Solutions | Founded by Samuel Growther",
     description:
-      "Meet Samuel Growther, founder of SamgroTech Solutions, and explore practical digital and business technology services from Kenya.",
+      "SamgroTech Solutions was founded by Samuel Growther, a Kenyan IT professional and technology builder. Explore the company and read the founder’s official biography.",
     images: [
       {
         url: "/images/samgrotech-logo.png",
